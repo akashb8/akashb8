@@ -1,5 +1,8 @@
 # 💫 About Me:
-With a solid professional foundation in Food Technology and hands-on experience as a Chemical Processing Engineer at Keventer-Parle Agro Ltd, I am currently pursuing an M.Sc. in Food Safety & Quality Management while actively transitioning into the world of technology and AI.I am deeply passionate about learning new programming languages and building practical, real-world applications. My technical toolkit currently includes proficiency in HTML, CSS, JavaScript, React JS, and Bootstrap, with a growing interest in exploring AI, Machine Learning, Deep Learning, and DevOps to broaden my capabilities. Beyond my technical pursuits, I am a creative individual who enjoys singing, music production, and reading, always eager to merge my analytical background with new technological horizons.
+With a solid professional foundation in Food Technology and hands-on experience as a Chemical Processing Engineer at Keventer-Parle Agro Ltd, 
+I am currently pursuing an M.Sc. in Food Safety & Quality Management while actively transitioning into the world of technology and AI.I am deeply passionate about learning new programming languages and building practical, real-world applications. 
+My technical toolkit currently includes proficiency in HTML, CSS, JavaScript, React JS, and Bootstrap, with a growing interest in exploring AI, Machine Learning, Deep Learning, and DevOps to broaden my capabilities. 
+Beyond my technical pursuits, I am a creative individual who enjoys singing, music production, and reading, always eager to merge my analytical background with new technological horizons.
 
 
 ## 🌐 Socials:
